@@ -1,3 +1,64 @@
 === pbb_bot_email ===
 
-{{Template:ConfigOptionSummary|pbb_bot_email|Yes|String}}
+{|
+|-
+! Required
+| Yes
+|-
+! Data type
+| String
+|}
+
+Sets the email address used by the bot to log in to plug.dj. The application will not start without this value set. No validation is performed on this value to decide whether it looks like an email address, so double check it.
+
+=== pbb_bot_password ===
+
+{|
+|-
+! Required
+| Yes
+|-
+! Data type
+| String
+|}
+
+Sets the password used by the bot to log in to plug.dj. The application will not start without this value set. '''Obviously, do not commit this to source control.'''
+
+=== pbb_immutable_config ===
+
+{|
+|-
+! Data type
+| Boolean
+|-
+! Default
+| True
+|}
+
+Whether the config object ought to be frozen and make immutable after all of the configuration is read in. It's recommended to leave this as true unless you have good reason to change it (e.g., your bot exposes an interface for configuration at runtime). Making configuration immutable can make your application's behavior simpler to understand and debug.
+
+=== pbb_log_all_events ===
+
+{|
+|-
+! Data type
+| Boolean
+|-
+! Default
+| False
+|}
+
+If set to true, PlugBotBase will log raw input data for all of the events it sees, even events which aren't supported or recognized. This is mostly important for development, but can be useful if you want to see which data from plug.dj is available but not being sent to your application. You can submit a pull request or file an issue to have this data supported.
+
+=== pbb_room_url ===
+
+{|
+|-
+! Required
+| Yes
+|-
+! Data type
+| String
+|}
+
+The room that the bot will log into after booting up. If the URL to your room is "https://plug.dj/MySpecialRoom", then the value here should be "MySpecialRoom".
