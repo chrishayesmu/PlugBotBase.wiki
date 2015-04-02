@@ -1,0 +1,5 @@
+See the following pages for details on how to use PlugBotBase:
+
+* [[Actions]]
+* Config options
+* Events
