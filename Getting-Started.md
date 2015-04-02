@@ -27,8 +27,8 @@ Note that these are not the only allowed configuration keys, they're just the on
 
 Functionality in PlugBotBase is automatically picked up based on files in the following directories:
 
-* `commands`: Modules in here expose commands which plug.dj users in your room can take advantage of.
-* `event_listeners`: Modules in here listen to events emitted by the plug.dj framework. In response they tend to update global state, or store info in a database, etc.
+* [[commands|Commands]]: Modules in here expose commands which plug.dj users in your room can take advantage of.
+* [[event_listeners|Event listeners]]: Modules in here listen to events emitted by the plug.dj framework. In response they tend to update global state, or store info in a database, etc.
 
 ## Step 4: Start up the bot ##
 
