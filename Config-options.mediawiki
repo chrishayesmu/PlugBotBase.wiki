@@ -35,7 +35,7 @@ Sets the password used by the bot to log in to plug.dj. The application will not
 | True
 |}
 
-Whether the config object ought to be frozen and make immutable after all of the configuration is read in. It's recommended to leave this as true unless you have good reason to change it (e.g., your bot exposes an interface for configuration at runtime). Making configuration immutable can make your application's behavior simpler to understand and debug.
+Whether the config object ought to be frozen and made immutable after all of the configuration is read in. It's recommended to leave this as true unless you have good reason to change it (e.g., your bot exposes an interface for configuration at runtime). Making configuration immutable can make your application's behavior simpler to understand and debug.
 
 === pbb_log_all_events ===
 
