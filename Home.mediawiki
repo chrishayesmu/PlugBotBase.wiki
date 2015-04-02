@@ -1,4 +1,6 @@
-See the following pages for details on how to use PlugBotBase:
+New to PlugBotBase? See the [[Getting Started]] page for information on how to jump in.
+
+Otherwise, see the following pages for details on some specific aspects of PlugBotBase:
 
 * [[Actions]]
 * [[Config options]]
