@@ -1,3 +1,3 @@
 === pbb_bot_email ===
 
-{{Config-option-summary|pbb_bot_email|Yes|String}}
+{{Config option summary|pbb_bot_email|Yes|String}}
