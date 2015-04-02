@@ -21,10 +21,15 @@ Everything except `pbb_config_file` should be defined in your JSON configuration
 }
 ```
 
-Note that these are not the only allowed configuration keys, they're just the only ones required by the framework. You can add any additional keys you want, and they'll be made available to your bot as part of the config object passed around. However, any config key starting with "pbb_" is reserved, and if you add keys which conflict with this, you may find your bot not working or behaving strangely in future versions. You can find an up-to-date list of configuration keys [[Config options|here]].
+Note that these are not the only allowed configuration keys, they're just the only ones required by the framework. You can add any additional keys you want, and they'll be made available to your bot as part of the config object passed around. However, any config key starting with "pbb_" is reserved, and if you add keys which conflict with this, you may find your bot not working or behaving strangely in future versions. You can find an up-to-date [[list of configuration keys here|Config options]].
 
 ## Step 3: Add some functionality ##
 
 Functionality in PlugBotBase is automatically picked up based on files in the following directories:
 
-* `commands`: Modules in here expose
+* `commands`: Modules in here expose commands which plug.dj users in your room can take advantage of.
+* `event_listeners`: Modules in here listen to events emitted by the plug.dj framework. In response they tend to update global state, or store info in a database, etc.
+
+## Step 4: Start up the bot ##
+
+Some NPM stuff goes here, too.
