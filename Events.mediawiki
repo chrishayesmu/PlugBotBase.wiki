@@ -78,10 +78,40 @@ This event is triggered by any type of message entered into the plug.dj chat box
 ! Meaning
 ! Optional
 |-
+| args
+| Array of Strings
+| The arguments provided to the command. Each word following the command name is considered a separate argument, where 'word' means 'run of non-space characters'. Consecutive spaces separating words are treated as a single space. If no arguments are entered, this will be an empty array.
+| No
+|-
+| command
+| String
+| The name of the command entered by the user.
+| No
+|-
+| isMuted
+| Boolean
 |
+| No
+|-
+| userID
+| Integer
 |
+| No
+|-
+| username
+| String
 |
+| No
+|-
+| userRole
+| String (Role)
+|
+| No
 |}
+
+This event is triggered whenever a user enters a command into the chat box. Commands are any chat message beginning with "!", and have the syntax:
+
+<code>!name [arg1, [arg2, ... ]]</code>
 
 == CHAT_DELETE ==
 
