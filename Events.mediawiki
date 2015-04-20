@@ -110,6 +110,8 @@ This event is triggered whenever a user enters a command into the chat box. Comm
 
 <code>!name [arg1, [arg2, ... ]]</code>
 
+Subscribing directly to this event should very rarely be necessary, since PlugBotBase includes support for creating command listeners via configuration. (TODO: link)
+
 == CHAT_DELETE ==
 
 {|
@@ -119,10 +121,18 @@ This event is triggered whenever a user enters a command into the chat box. Comm
 ! Meaning
 ! Optional
 |-
+| chatID
+| String
 |
-|
-|
+| No
+|-
+| modUserID
+| Integer
+| The user ID of the moderator who deleted the chat message.
+| No
 |}
+
+This event is triggered when a moderator deletes a chat message.
 
 == DJ_LIST_CYCLE ==
 
@@ -133,10 +143,23 @@ This event is triggered whenever a user enters a command into the chat box. Comm
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| isDjCycleOn
+| Boolean
+| Whether DJ Cycle is now enabled following this event.
+| No
+|-
+| modUserID
+| Integer
+| The user ID of the moderator who changed DJ Cycle.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who changed DJ Cycle.
+| No
 |}
+
+This event is triggered whenever a moderator enables or disables DJ Cycle in the room.
 
 == DJ_LIST_LOCKED ==
 
@@ -147,9 +170,25 @@ This event is triggered whenever a user enters a command into the chat box. Comm
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| isWaitListOpen
+| Boolean
+| Whether or not the wait list is unlocked following this event.
+| No
+|-
+| modUserID
+| Integer
+| The user ID of the moderator who changed the wait list state.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who changed the wait list state.
+| No
+|-
+| wasWaitListCleared
+| Boolean
+| Whether or not the wait list was cleared at the same time it was locked/unlocked.
+| No
 |}
 
 == DJ_LIST_UPDATE ==
