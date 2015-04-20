@@ -2,6 +2,25 @@ All event names here are from the Event enum.
 
 == ADVANCE ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+| incomingDJ 
+|
+| Yes
+|-
+| media
+|
+| Yes
+|-
+| startDate
+|
+| Yes
+|}
+
 == BAN ==
 
 == CHAT ==
