@@ -11,13 +11,16 @@ All event names here are from the Event enum.
 |-
 | incomingDJ 
 |
+|
 | Yes
 |-
 | media
 |
+|
 | Yes
 |-
 | startDate
+|
 |
 | Yes
 |}
@@ -40,8 +43,28 @@ All event names here are from the Event enum.
 |-
 | isMuted
 | Boolean
-| 
-|
+| Whether or not the user attempting to speak has actually been muted.
+| No
+|-
+| message
+| String
+| The message which was sent
+| No
+|-
+| type
+| String (ChatType)
+| A value from the ChatType enum (TODO: add link) showing what type of message was sent.
+| No
+|-
+| userID
+| Integer
+| A unique ID assigned by plug.dj representing the user, which remains constant through name changes.
+| No
+|-
+| username
+| String
+| The username of the user who sent the message
+| No
 |}
 
 == CHAT_COMMAND ==
