@@ -24,8 +24,6 @@ All event names here are from the Event enum.
 | Yes
 |}
 
-== BAN ==
-
 == CHAT ==
 
 {|
@@ -36,7 +34,7 @@ All event names here are from the Event enum.
 |-
 | chatID
 | String
-| A unique ID assigned by plug.dj to every chat message. (Not clear if this is globally unique or unique to just the room.)
+| A unique ID assigned by plug.dj to every chat message.
 | No
 |-
 | isMuted
@@ -123,7 +121,7 @@ Subscribing directly to this event should very rarely be necessary, since PlugBo
 |-
 | chatID
 | String
-|
+| The unique ID assigned by plug.dj to the deleted chat message. 
 | No
 |-
 | modUserID
@@ -191,6 +189,8 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 | No
 |}
 
+This event is triggered whenever a moderator locks or unlocks the wait list for the room.
+
 == DJ_LIST_UPDATE ==
 
 {|
@@ -200,10 +200,18 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| userIDs
+| Array of Integers
+| The user IDs of the users who are in the wait list following this event, in order such that userIDs[0] will be the next DJ to play.
+| No
 |}
+
+This event is triggered whenever the wait list changes. This includes:
+
+* A user joining the wait list
+* A user leaving the wait list
+
+TODO: expand this list; there's many more cases. DJ Advance doesn't appear to be a case.
 
 == EARN ==
 
@@ -214,10 +222,18 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| level
+| Integer
+| The bot's level after the event.
+| No
+|-
+| totalExp
+| Integer
+| The bot's total experience level after the event.
+| No
 |}
+
+This event is triggered when the bot earns experience by being in the room. This does not necessarily mean the bot has leveled up.
 
 == GRAB ==
 
@@ -228,10 +244,13 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| userID
+| Integer
+| The user ID of the user who grabbed the current song.
+| No
 |}
+
+This event is triggered when a user grabs the song that's currently playing.
 
 == MODERATE_ADD_DJ ==
 
@@ -242,10 +261,23 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| modUserID 
+| Integer
+| The user ID of the moderator who added the user to the wait list.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who added the user to the wait list.
+| No
+|-
+| username
+| String
+| The username of the user who was added to the wait list.
+| No
 |}
+
+This event is triggered when a moderator adds somebody to the wait list.
 
 == MODERATE_BAN ==
 
@@ -256,9 +288,25 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| duration
+| String (BanDuration)
+| How long the user is banned for.
+| No
+|-
+| modUserID
+| Integer
+| The user ID of the moderator who banned the user.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who banned the user.
+| No
+|-
+| username
+| String
+| The username of the user who was banned.
+| No
 |}
 
 == MODERATE_MOVE_DJ ==
