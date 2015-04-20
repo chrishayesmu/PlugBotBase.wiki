@@ -3,7 +3,6 @@ All event names here are from the Event enum.
 == ADVANCE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -30,7 +29,6 @@ All event names here are from the Event enum.
 == CHAT ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -43,7 +41,7 @@ All event names here are from the Event enum.
 |-
 | isMuted
 | Boolean
-| Whether or not the user attempting to speak has actually been muted.
+| Whether or not the user attempting to speak is currently muted.
 | No
 |-
 | message
@@ -63,7 +61,7 @@ All event names here are from the Event enum.
 |-
 | username
 | String
-| The username of the user who sent the message
+| The username of the user who sent the message.
 | No
 |}
 
@@ -72,7 +70,6 @@ This event is triggered by any type of message entered into the plug.dj chat box
 == CHAT_COMMAND ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -90,22 +87,22 @@ This event is triggered by any type of message entered into the plug.dj chat box
 |-
 | isMuted
 | Boolean
-|
+| Whether or not the user attempting to use a command is currently muted.
 | No
 |-
 | userID
 | Integer
-|
+| A unique ID assigned by plug.dj representing the user, which remains constant through name changes.
 | No
 |-
 | username
 | String
-|
+| The username of the user who sent the command.
 | No
 |-
 | userRole
 | String (Role)
-|
+| The role of the user who sent the command.
 | No
 |}
 
