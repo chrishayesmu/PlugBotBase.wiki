@@ -25,50 +25,325 @@ All event names here are from the Event enum.
 
 == CHAT ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == CHAT_COMMAND ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == CHAT_DELETE ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == DJ_LIST_CYCLE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == DJ_LIST_LOCKED ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == DJ_LIST_UPDATE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == EARN ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == GRAB ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == MODERATE_ADD_DJ ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == MODERATE_BAN ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == MODERATE_MOVE_DJ ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == MODERATE_MUTE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == MODERATE_REMOVE_DJ ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == MODERATE_SKIP ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == MODERATE_STAFF ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == ROOM_DESCRIPTION_UPDATE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == ROOM_JOIN ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == ROOM_MIN_CHAT_LEVEL_UPDATE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == ROOM_NAME_UPDATE ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == ROOM_WELCOME_UPDATE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == SKIP ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == USER_JOIN ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
 
 == USER_LEAVE ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == USER_UPDATE ==
 
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
+
 == VOTE ==
+
+{|
+|+ Event object
+! Key
+! Value
+! Optional
+|-
+|
+|
+|
+|}
