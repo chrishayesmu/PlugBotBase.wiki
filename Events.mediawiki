@@ -67,6 +67,8 @@ All event names here are from the Event enum.
 | No
 |}
 
+This event is triggered by any type of message entered into the plug.dj chat box, including chat messages, emotes, and commands.
+
 == CHAT_COMMAND ==
 
 {|
