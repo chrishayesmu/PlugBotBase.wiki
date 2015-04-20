@@ -5,7 +5,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 | incomingDJ 
@@ -28,11 +29,18 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
-|
-|
+| chatID
+| String
+| A unique ID assigned by plug.dj to every chat message. (Not clear if this is globally unique or unique to just the room.)
+| No
+|-
+| isMuted
+| Boolean
+| 
 |
 |}
 
@@ -41,7 +49,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -54,7 +63,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -67,7 +77,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -80,7 +91,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -93,7 +105,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -106,7 +119,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -119,7 +133,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -132,7 +147,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -145,7 +161,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -158,7 +175,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -171,7 +189,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -184,7 +203,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -197,7 +217,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -210,7 +231,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -223,7 +245,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -236,7 +259,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -249,7 +273,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -262,7 +287,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -275,7 +301,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -288,7 +315,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -301,7 +329,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -314,7 +343,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -327,7 +357,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
@@ -340,7 +371,8 @@ All event names here are from the Event enum.
 {|
 |+ Event object
 ! Key
-! Value
+! Type
+! Meaning
 ! Optional
 |-
 |
