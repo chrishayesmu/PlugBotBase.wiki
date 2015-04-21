@@ -50,7 +50,7 @@ This event is triggered whenever a new song begins playing in the room. That can
 | The message which was sent
 |-
 | type
-| String (ChatType)
+| String ([[Enums#ChatType|ChatType]])
 | A value from the ChatType enum (TODO: add link) showing what type of message was sent.
 |-
 | userID
