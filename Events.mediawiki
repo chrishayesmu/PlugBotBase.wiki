@@ -113,7 +113,6 @@ Subscribing directly to this event should very rarely be necessary, since PlugBo
 == CHAT_DELETE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -135,7 +134,6 @@ This event is triggered when a moderator deletes a chat message.
 == DJ_LIST_CYCLE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -162,7 +160,6 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 == DJ_LIST_LOCKED ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -194,7 +191,6 @@ This event is triggered whenever a moderator locks or unlocks the wait list for 
 == DJ_LIST_UPDATE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -216,7 +212,6 @@ TODO: expand this list; there's many more cases. DJ Advance doesn't appear to be
 == EARN ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -238,7 +233,6 @@ This event is triggered when the bot earns experience by being in the room. This
 == GRAB ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -255,7 +249,6 @@ This event is triggered when a user grabs the song that's currently playing.
 == MODERATE_ADD_DJ ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -282,7 +275,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == MODERATE_BAN ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -309,80 +301,154 @@ This event is triggered when a moderator adds somebody to the wait list.
 | No
 |}
 
+This event is triggered by a moderator kicking or banning a user from the room.
+
 == MODERATE_MOVE_DJ ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| modUserID
+| Integer
+| The user ID of the moderator who moved the user.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who moved the user.
+| No
+|-
+| movedUsername
+| String
+| The username of the user who was moved.
+| No
+|-
+| newPosition
+| Integer
+| The user's new position in the wait list. This is zero-indexed; a value of 0 means the user is at the top of the wait list.
+| No
+|-
+| oldPosition
+| Integer
+| The user's original position in the wait list. This is zero-indexed; a value of 0 means the user was at the top of the wait list.
+| No
 |}
+
+This event is triggered when a moderator changes a user's position in the wait list.
 
 == MODERATE_MUTE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| modUsername
+| String
+| The username of the moderator who muted the user.
+| No
+|-
+| muteDurationInSeconds
+| Integer
+| How long the user has been muted for, in seconds.
+| No
+|-
+| mutedUserID
+| Integer
+| The user ID of the user who was muted.
+| No
+|-
+| mutedUsername
+| String
+| The username of the user who was muted.
+| No
+|-
+| reason
+| String (MuteReason)
+| The reason given by the moderator for muting the user.
+| No
 |}
+
+This event is triggered when a moderator mutes a user in the room.
 
 == MODERATE_REMOVE_DJ ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| modUserID
+| Integer
+| The user ID of the moderator who removed the user from the wait list.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who removed the user from the wait list.
+| No
+|-
+| removedUsername
+| String
+| The username of the user who was removed from the wait list.
+| No
 |}
 
 == MODERATE_SKIP ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| modUserID
+| Integer
+| The user ID of the moderator who skipped the current DJ.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who skipped the current DJ.
+| No
 |}
+
+This event is triggered when a moderator skips the current DJ.
 
 == MODERATE_STAFF ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| modUserID
+| Integer
+| The user ID of the moderator who changed the users' staff status.
+| No
+|-
+| modUsername
+| String
+| The username of the moderator who changed the users' staff status.
+| No
+|-
+| users
+| Array of Users
+| A list of users who had their role changed.
+| No
 |}
+
+This event is triggered whenever a moderator changes somebody's role in the room.
 
 == ROOM_DESCRIPTION_UPDATE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -396,7 +462,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == ROOM_JOIN ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -410,7 +475,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == ROOM_MIN_CHAT_LEVEL_UPDATE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -424,7 +488,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == ROOM_NAME_UPDATE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -438,7 +501,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == ROOM_WELCOME_UPDATE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -452,7 +514,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == SKIP ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -466,7 +527,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == USER_JOIN ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -480,7 +540,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == USER_LEAVE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -494,7 +553,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == USER_UPDATE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
@@ -508,7 +566,6 @@ This event is triggered when a moderator adds somebody to the wait list.
 == VOTE ==
 
 {|
-|+ Event object
 ! Key
 ! Type
 ! Meaning
