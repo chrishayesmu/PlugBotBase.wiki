@@ -58,4 +58,36 @@ When plug.dj starts playing media, for some reason it decides to try splitting t
 | How many woots the media received.
 |}
 
+The "Score" object represents the total score of a media after it's finished playing.
+
 == User ==
+
+{|
+! Key
+! Type
+! Meaning
+|-
+| avatarID
+| String
+| A string representing what avatar the user has selected. PlugBotBase does not currently have a mapping from these IDs to more intelligible names.
+|-
+| joinDate
+| String
+| The date and time, in UTC, when the user created their plug.dj account. The string is formatted as <code>yyyy-mm-dd HH:MM:SS.SSSSSS</code>.
+|-
+| level
+| Integer
+| The user's level.
+|-
+| role
+| String (Role)
+| The user's role in the room.
+|-
+| userID
+| Integer
+| A unique ID assigned by plug.dj representing the user, which remains constant through name changes.
+|-
+| username
+| String
+| The user's username, visible to others on the site.
+|}
