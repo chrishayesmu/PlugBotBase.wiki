@@ -52,5 +52,8 @@ You can write the following in `main.js`:
 ```JavaScript
 var path = require("path");
 var PlugBotBase = require("PlugBotBase");
+
 PlugBotBase.start(path.resolve(__dirname, ".."));
 ```
+
+Very simply, this tells PlugBotBase where the base directory for your bot is located. It is relative to this directory that PlugBotBase will begin looking for commands and event listeners.
