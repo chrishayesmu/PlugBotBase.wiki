@@ -1,4 +1,4 @@
-All event names here are from the Event enum.
+All event names here are from the Event enum. Each table represents what values are present in the object which is passed to event listeners. All of the values inside of these objects are guaranteed to be present unless their documentation states otherwise.
 
 == ADVANCE ==
 
