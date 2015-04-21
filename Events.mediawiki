@@ -25,7 +25,7 @@ All event names here are from the Event enum. Each table represents what values 
 |-
 | waitlistedDJs
 | Array of [[Types#User|Users]]
-| A list of all the DJs in the wait list, in order such that waitlistedDJs[0] is at the top of the wait list.
+| A list of all the DJs in the wait list, in order such that <code>waitlistedDJs[0]</code> is at the top of the wait list.
 |}
 
 This event is triggered whenever a new song begins playing in the room. That can be the result of a DJ skipping or leaving, a song ending normally, or any other situation that causes a new song to play.
