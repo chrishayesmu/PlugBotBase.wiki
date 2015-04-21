@@ -6,22 +6,26 @@ All event names here are from the Event enum.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | incomingDJ
 | User (TODO add link)
 | The user who will is DJing after this event.
-| No
 |-
 | media
 | Media
-| The media which is being played after this event.
-| No
+| The media which is now playing after this event.
+|-
+| previousPlay
+| Object
+| '''Can be null.'''
 |-
 | startDate
 | String
-| The date and time, in UTC, that the media began playing at. The string is formatted as <code>YYYY-MM-DD HH:MM:SS.SSSSSS</code>.
-| No
+| The date and time, in UTC, that the media began playing at. The string is formatted as <code>yyyy-mm-dd HH:MM:SS.SSSSSS</code>.
+|-
+| waitlistedDJs
+| Array of Users TODO add link
+| A list of all the DJs in the wait list, in order such that waitlistedDJs[0] is at the top of the wait list.
 |}
 
 == CHAT ==
@@ -30,37 +34,30 @@ All event names here are from the Event enum.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | chatID
 | String
 | A unique ID assigned by plug.dj to every chat message.
-| No
 |-
 | isMuted
 | Boolean
 | Whether or not the user attempting to speak is currently muted.
-| No
 |-
 | message
 | String
 | The message which was sent
-| No
 |-
 | type
 | String (ChatType)
 | A value from the ChatType enum (TODO: add link) showing what type of message was sent.
-| No
 |-
 | userID
 | Integer
 | A unique ID assigned by plug.dj representing the user, which remains constant through name changes.
-| No
 |-
 | username
 | String
 | The username of the user who sent the message.
-| No
 |}
 
 This event is triggered by any type of message entered into the plug.dj chat box, including chat messages, emotes, and commands.
@@ -71,37 +68,30 @@ This event is triggered by any type of message entered into the plug.dj chat box
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | args
 | Array of Strings
 | The arguments provided to the command. Each word following the command name is considered a separate argument, where 'word' means 'run of non-space characters'. Consecutive spaces separating words are treated as a single space. If no arguments are entered, this will be an empty array.
-| No
 |-
 | command
 | String
 | The name of the command entered by the user.
-| No
 |-
 | isMuted
 | Boolean
 | Whether or not the user attempting to use a command is currently muted.
-| No
 |-
 | userID
 | Integer
 | A unique ID assigned by plug.dj representing the user, which remains constant through name changes.
-| No
 |-
 | username
 | String
 | The username of the user who sent the command.
-| No
 |-
 | userRole
 | String (Role)
 | The role of the user who sent the command.
-| No
 |}
 
 This event is triggered whenever a user enters a command into the chat box. Commands are any chat message beginning with "!", and have the syntax:
@@ -116,17 +106,14 @@ Subscribing directly to this event should very rarely be necessary, since PlugBo
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | chatID
 | String
 | The unique ID assigned by plug.dj to the deleted chat message. 
-| No
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who deleted the chat message.
-| No
 |}
 
 This event is triggered when a moderator deletes a chat message.
@@ -137,22 +124,18 @@ This event is triggered when a moderator deletes a chat message.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | isDjCycleOn
 | Boolean
 | Whether DJ Cycle is now enabled following this event.
-| No
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who changed DJ Cycle.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who changed DJ Cycle.
-| No
 |}
 
 This event is triggered whenever a moderator enables or disables DJ Cycle in the room.
@@ -163,27 +146,22 @@ This event is triggered whenever a moderator enables or disables DJ Cycle in the
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | isWaitListOpen
 | Boolean
 | Whether or not the wait list is unlocked following this event.
-| No
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who changed the wait list state.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who changed the wait list state.
-| No
 |-
 | wasWaitListCleared
 | Boolean
 | Whether or not the wait list was cleared at the same time it was locked/unlocked.
-| No
 |}
 
 This event is triggered whenever a moderator locks or unlocks the wait list for the room.
@@ -194,12 +172,10 @@ This event is triggered whenever a moderator locks or unlocks the wait list for 
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | userIDs
 | Array of Integers
 | The user IDs of the users who are in the wait list following this event, in order such that userIDs[0] will be the next DJ to play.
-| No
 |}
 
 This event is triggered whenever the wait list changes. This includes:
@@ -215,17 +191,14 @@ TODO: expand this list; there's many more cases. DJ Advance doesn't appear to be
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | level
 | Integer
 | The bot's level after the event.
-| No
 |-
 | totalExp
 | Integer
 | The bot's total experience level after the event.
-| No
 |}
 
 This event is triggered when the bot earns experience by being in the room. This does not necessarily mean the bot has leveled up.
@@ -236,12 +209,10 @@ This event is triggered when the bot earns experience by being in the room. This
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | userID
 | Integer
 | The user ID of the user who grabbed the current song.
-| No
 |}
 
 This event is triggered when a user grabs the song that's currently playing.
@@ -252,22 +223,18 @@ This event is triggered when a user grabs the song that's currently playing.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | modUserID 
 | Integer
 | The user ID of the moderator who added the user to the wait list.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who added the user to the wait list.
-| No
 |-
 | username
 | String
 | The username of the user who was added to the wait list.
-| No
 |}
 
 This event is triggered when a moderator adds somebody to the wait list.
@@ -278,27 +245,22 @@ This event is triggered when a moderator adds somebody to the wait list.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | duration
 | String (BanDuration)
 | How long the user is banned for.
-| No
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who banned the user.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who banned the user.
-| No
 |-
 | username
 | String
 | The username of the user who was banned.
-| No
 |}
 
 This event is triggered by a moderator kicking or banning a user from the room.
@@ -309,32 +271,26 @@ This event is triggered by a moderator kicking or banning a user from the room.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who moved the user.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who moved the user.
-| No
 |-
 | movedUsername
 | String
 | The username of the user who was moved.
-| No
 |-
 | newPosition
 | Integer
 | The user's new position in the wait list. This is zero-indexed; a value of 0 means the user is at the top of the wait list.
-| No
 |-
 | oldPosition
 | Integer
 | The user's original position in the wait list. This is zero-indexed; a value of 0 means the user was at the top of the wait list.
-| No
 |}
 
 This event is triggered when a moderator changes a user's position in the wait list.
@@ -345,32 +301,26 @@ This event is triggered when a moderator changes a user's position in the wait l
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | modUsername
 | String
 | The username of the moderator who muted the user.
-| No
 |-
 | muteDurationInSeconds
 | Integer
 | How long the user has been muted for, in seconds.
-| No
 |-
 | mutedUserID
 | Integer
 | The user ID of the user who was muted.
-| No
 |-
 | mutedUsername
 | String
 | The username of the user who was muted.
-| No
 |-
 | reason
 | String (MuteReason)
 | The reason given by the moderator for muting the user.
-| No
 |}
 
 This event is triggered when a moderator mutes a user in the room.
@@ -381,22 +331,18 @@ This event is triggered when a moderator mutes a user in the room.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who removed the user from the wait list.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who removed the user from the wait list.
-| No
 |-
 | removedUsername
 | String
 | The username of the user who was removed from the wait list.
-| No
 |}
 
 == MODERATE_SKIP ==
@@ -405,17 +351,14 @@ This event is triggered when a moderator mutes a user in the room.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who skipped the current DJ.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who skipped the current DJ.
-| No
 |}
 
 This event is triggered when a moderator skips the current DJ.
@@ -426,22 +369,18 @@ This event is triggered when a moderator skips the current DJ.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | modUserID
 | Integer
 | The user ID of the moderator who changed the users' staff status.
-| No
 |-
 | modUsername
 | String
 | The username of the moderator who changed the users' staff status.
-| No
 |-
 | users
 | Array of Users
 | A list of users who had their role changed.
-| No
 |}
 
 This event is triggered whenever a moderator changes somebody's role in the room.
@@ -452,17 +391,14 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | newDescription
 | String
 | The room's new description following this event.
-| No
 |-
 | userID
 | Integer
 | The user ID of the moderator who changed the room's description.
-| No
 |}
 
 This event is triggered by a moderator changing the room's description.
@@ -473,12 +409,10 @@ This event is triggered by a moderator changing the room's description.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | roomName
 | String
 | The name of the room the bot has joined.
-| No
 |}
 
 This event is triggered when the bot connects to a room.
@@ -489,17 +423,14 @@ This event is triggered when the bot connects to a room.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | minLevel
 | Integer
 | The new minimum level which is required to chat in the room. Only users at or above this level will be able to chat.
-| No
 |-
 | userID
 | Integer
 | The user ID of the moderator who changed the minimum chat level for the room.
-| No
 |}
 
 This event is triggered when a moderator changes the minimum level required to chat in the room.
@@ -510,17 +441,14 @@ This event is triggered when a moderator changes the minimum level required to c
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | newName
 | String
 | The new name of the room.
-| No
 |-
 | userID
 | Integer
 | The user ID of the moderator who changed the name of the room.
-| No
 |}
 
 This event is triggered when a moderator changes the name of the room.
@@ -531,17 +459,14 @@ This event is triggered when a moderator changes the name of the room.
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | newWelcomeMessage
 | String
 | The new welcome message that users will see when joining the room.
-| No
 |-
 | userID
 | Integer
 | The user ID of the moderator who changed the room's welcome message.
-| No
 |}
 
 This event is triggered when a moderator changes the welcome message for the room.
@@ -552,12 +477,10 @@ This event is triggered when a moderator changes the welcome message for the roo
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | userID
 | Integer
 | The user ID of the user who was DJing and decided to skip.
-| No
 |}
 
 This event is triggered when a user decides to skip their own song. It is not triggered by a moderator forcibly skipping a DJ.
@@ -586,17 +509,14 @@ This event is triggered whenever a user currently in the room updates their user
 ! Key
 ! Type
 ! Meaning
-! Optional
 |-
 | userID
 | Integer
 | The user ID of the user casting a vote.
-| No
 |-
 | vote
 | Integer
 | The value of the vote cast. Values are 1 for a Woot and -1 for a Meh.
-| No
 |}
 
 This event is triggered whenever a user in the room casts a vote on the current song.
