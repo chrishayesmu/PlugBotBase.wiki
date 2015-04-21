@@ -51,7 +51,7 @@ This event is triggered whenever a new song begins playing in the room. That can
 |-
 | type
 | String ([[Enums#ChatType|ChatType]])
-| A value from the ChatType enum (TODO: add link) showing what type of message was sent.
+| A value from the [[Enums#ChatType|ChatType]] enum showing what type of message was sent.
 |-
 | userID
 | Integer
@@ -92,7 +92,7 @@ This event is triggered by any type of message entered into the plug.dj chat box
 | The username of the user who sent the command.
 |-
 | userRole
-| String (Role)
+| String ([[Enums#UserRole|UserRole]])
 | The role of the user who sent the command.
 |}
 
@@ -249,7 +249,7 @@ This event is triggered when a moderator adds somebody to the wait list.
 ! Meaning
 |-
 | duration
-| String (BanDuration)
+| String ([[Enums#BanDuration|BanDuration]])
 | How long the user is banned for.
 |-
 | modUserID
@@ -321,7 +321,7 @@ This event is triggered when a moderator changes a user's position in the wait l
 | The username of the user who was muted.
 |-
 | reason
-| String (MuteReason)
+| String ([[Enums#MuteReason|MuteReason]])
 | The reason given by the moderator for muting the user.
 |}
 
@@ -381,7 +381,7 @@ This event is triggered when a moderator skips the current DJ.
 | The username of the moderator who changed the users' staff status.
 |-
 | users
-| Array of Users
+| Array of [[Types#User|Users]]
 | A list of users who had their role changed.
 |}
 
@@ -489,19 +489,19 @@ This event is triggered when a user decides to skip their own song. It is not tr
 
 == USER_JOIN ==
 
-'''This event passes a User object to its event listeners.''' TODO: add link
+'''This event passes a [[Types#User|User]] object to its event listeners.'''
 
 This event is triggered whenever a user joins the room.
 
 == USER_LEAVE ==
 
-'''This event passes a User object to its event listeners.''' TODO: add link
+'''This event passes a [[Types#User|User]] object to its event listeners.'''
 
 This event is triggered whenever a user leaves the room.
 
 == USER_UPDATE ==
 
-'''This event passes a User object to its event listeners.''' TODO: add link
+'''This event passes a [[Types#User|User]] object to its event listeners.'''
 
 This event is triggered whenever a user currently in the room updates their user info.
 
