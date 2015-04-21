@@ -1,10 +1,10 @@
-## Step 1: <some npm stuff> ##
+## Step 1: NPM setup ##
 
-TBD
+Either add a dependency to PlugBotBase in your `packages.json` and run `npm install`, or just run `npm install PlugBotBase`.
 
 ## Step 2: Set up your configuration ##
 
-The base functionality in PlugBotBase is configuration-driven. There are only three required pieces of configuration, and one optional. The optional configuration is the only one which is intended to be stored in NPM's config; everything else is stored in a JSON file. The configuration keys are:
+The base functionality in PlugBotBase is configuration-driven. There are only three required pieces of configuration. The optional configuration is the only one which is intended to be stored in NPM's config; everything else is stored in a JSON file. The configuration keys are:
 
 * `pbb_config_file`: This is the optional, NPM-only key. You can define this key in your package.json under config, or by using `npm config set ...`. This key tells PlugBotBase where to find your main JSON configuration file. You can supply an absolute or a relative path; if relative, it will be treated as being relative to the directory which contains your package.json file. If not set, the default is "config.json".
 * `pbb_bot_email`: This is the email address your bot uses to log in to plug.dj. Facebook logins are not supported.
@@ -23,13 +23,26 @@ Everything except `pbb_config_file` should be defined in your JSON configuration
 
 Note that these are not the only allowed configuration keys, they're just the only ones required by the framework. You can add any additional keys you want, and they'll be made available to your bot as part of the config object passed around. However, any config key starting with "pbb_" is reserved, and if you add keys which conflict with this, you may find your bot not working or behaving strangely in future versions. You can find an up-to-date [[list of configuration keys here|Config options]].
 
-## Step 3: Add some functionality ##
+## Step 3: Optional: Add some functionality ##
+
+(While this step is optional to just getting the bot running, you aren't going to see a whole lot going on without writing some code here. But you can skip this just to test your first-time setup.)
 
 Functionality in PlugBotBase is automatically picked up based on files in the following directories:
 
 * [[commands|Commands]]: Modules in here expose commands which plug.dj users in your room can take advantage of.
 * [[event_listeners|Event listeners]]: Modules in here listen to events emitted by the plug.dj framework. In response they tend to update global state, or store info in a database, etc.
 
-## Step 4: Start up the bot ##
+## Step 4: Write a simple starter file ##
 
-Some NPM stuff goes here, too.
+The last thing to do is write a basic file to execute your bot from. Given the following sample directory structure:
+
+    MyNodeProject/
+        commands/
+            Command1.js
+        config/
+            config.json
+        event_listeners/
+            EventListener1.js
+            EventListener2.js
+        src/
+            main.js
