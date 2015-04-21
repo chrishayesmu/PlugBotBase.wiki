@@ -8,23 +8,23 @@ All event names here are from the Event enum.
 ! Meaning
 |-
 | incomingDJ
-| [[Types#User|User]] (TODO add link)
+| [[Types#User|User]]
 | The user who will is DJing after this event.
 |-
 | media
-| Media
+| [[Types#Media|Media]]
 | The media which is now playing after this event.
 |-
 | previousPlay
 | Object
-| '''Can be null.''' An object representing the song playing before this one. It has 3 keys: '''dj''' (a User object), '''media''' (a Media object), and '''score''' (a Score object). TODO add links
+| '''Can be null.''' An object representing the song playing before this one. It has 3 keys: '''dj''' (a [[Types#User|User]] object), '''media''' (a [[Types#Media|Media]] object), and '''score''' (a [[Types#Score|Score]] object).
 |-
 | startDate
 | String
 | The date and time, in UTC, that the media began playing at. The string is formatted as <code>yyyy-mm-dd HH:MM:SS.SSSSSS</code>.
 |-
 | waitlistedDJs
-| Array of Users TODO add link
+| Array of [[Types#User|Users]]
 | A list of all the DJs in the wait list, in order such that waitlistedDJs[0] is at the top of the wait list.
 |}
 
