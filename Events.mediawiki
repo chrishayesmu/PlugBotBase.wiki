@@ -17,7 +17,7 @@ All event names here are from the Event enum.
 |-
 | previousPlay
 | Object
-| '''Can be null.'''
+| '''Can be null.''' An object representing the song playing before this one. It has 3 keys: '''dj''' (a User object), '''media''' (a Media object), and '''score''' (a Score object). TODO add links
 |-
 | startDate
 | String
