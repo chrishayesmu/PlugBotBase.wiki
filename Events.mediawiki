@@ -17,7 +17,7 @@ All event names here are from the Event enum. Each table represents what values 
 |-
 | previousPlay
 | Object
-| '''Can be null.''' An object representing the song playing before this one. It has 3 keys: '''dj''' (a [[Types#User|User]] object), '''media''' (a [[Types#Media|Media]] object), and '''score''' (a [[Types#Score|Score]] object).
+| '''Can be null.''' An object representing the song playing before this one. It has 3 keys: '''dj''' (a [[Types#User|User]] object), '''media''' (a [[Types#Media|Media]] object), and '''score''' (a [[Types#Score|Score]] object). This object will be null if there is no previous play (e.g., no one was DJing previously).
 |-
 | startDate
 | String
