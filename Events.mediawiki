@@ -564,19 +564,19 @@ This event is triggered when a user decides to skip their own song. It is not tr
 
 == USER_JOIN ==
 
-''This event passes a User object to its event listeners.'' TODO: add link
+'''This event passes a User object to its event listeners.''' TODO: add link
 
 This event is triggered whenever a user joins the room.
 
 == USER_LEAVE ==
 
-''This event passes a User object to its event listeners.'' TODO: add link
+'''This event passes a User object to its event listeners.''' TODO: add link
 
 This event is triggered whenever a user leaves the room.
 
 == USER_UPDATE ==
 
-''This event passes a User object to its event listeners.'' TODO: add link
+'''This event passes a User object to its event listeners.''' TODO: add link
 
 This event is triggered whenever a user currently in the room updates their user info.
 
@@ -598,3 +598,5 @@ This event is triggered whenever a user currently in the room updates their user
 | The value of the vote cast. Values are 1 for a Woot and -1 for a Meh.
 | No
 |}
+
+This event is triggered whenever a user in the room casts a vote on the current song.
