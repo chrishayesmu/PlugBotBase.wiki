@@ -8,20 +8,20 @@ All event names here are from the Event enum.
 ! Meaning
 ! Optional
 |-
-| incomingDJ 
-|
-|
-| Yes
+| incomingDJ
+| User (TODO add link)
+| The user who will is DJing after this event.
+| No
 |-
 | media
-|
-|
-| Yes
+| Media
+| The media which is being played after this event.
+| No
 |-
 | startDate
-|
-|
-| Yes
+| String
+| The date and time, in UTC, that the media began playing at. The string is formatted as <code>YYYY-MM-DD HH:MM:SS.SSSSSS</code>.
+| No
 |}
 
 == CHAT ==
