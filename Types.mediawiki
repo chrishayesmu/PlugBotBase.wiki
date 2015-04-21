@@ -11,7 +11,7 @@ This page lists the various object types used throughout PlugBotBase.
 | String
 | plug.dj's guess at what the author of the media is.
 |-
-| contentId
+| contentID
 | String
 | The ID of the media. For videos from YouTube, this is the video ID.
 |-
