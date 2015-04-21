@@ -49,5 +49,7 @@ The last thing to do is write a basic file to execute your bot from. Given the f
 
 You can write the following in `main.js`:
 
-    var PlugBotBase = require("PlugBotBase");
-    PlugBotBase.start(__dirname + "/..");
+```JavaScript
+var PlugBotBase = require("PlugBotBase");
+PlugBotBase.start(__dirname + "/..");
+```
