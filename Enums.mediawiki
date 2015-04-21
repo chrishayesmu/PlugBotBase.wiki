@@ -1,5 +1,89 @@
 This page contains a listing of the various enums exposed by PlugBotBase.
 
+== BanDuration ==
+
+{|
+! Key
+! Meaning
+|-
+| DAY 
+| The user has been banned for 1 day.
+|-
+| HOUR 
+| The user has been banned for 1 hour.
+|-
+| FOREVER
+| The user has been banned permanently.
+|}
+
+== ChatType ==
+
+{|
+! Key
+! Meaning
+|-
+| COMMAND
+| The user's chat was a command, meaning it started with "!".
+|-
+| EMOTE
+| The user sent an emote.
+|-
+| MESSAGE
+| The user sent an ordinary chat message.
+|}
+
 == Event ==
 
-All of the Event enums, and what they represent, are available [[Events|here]].
+All of the Event enum values, and what events they represent, are available [[Events|here]].
+
+== MuteReason ==
+
+{|
+! Key
+|-
+| NEGATIVE_ATTITUDE
+|-
+| OFFENSIVE_LANGUAGE 
+|-
+| SPAMMING_OR_TROLLING
+|-
+| VERBAL_ABUSE_OR_HARASSMENT
+|-
+| VIOLATING_COMMUNITY_RULES
+|}
+
+The underlying type of this enum is String, for easy logging purposes.
+
+== UserRole ==
+
+{|
+! Key
+! name
+! level
+|-
+| NONE
+| none
+| 0
+|-
+| RESIDENT_DJ
+| residentDj
+| 1
+|-
+| BOUNCER
+| bouncer
+| 2
+|-
+| MANAGER
+| manager
+| 3
+|-
+| COHOST
+| cohost
+| 4
+|-
+| HOST
+| host
+| 5
+|}
+
+Represents a user's role in the room. Each value in the enum is an object with 2 keys: '''name''' and '''level'''. The '''name''' value is just a more-printable version of the role's name; the '''level''' value is an Integer which can be used to compare two user's roles directly (e.g., <code>user1.role.level > user2.role.level</code>).
