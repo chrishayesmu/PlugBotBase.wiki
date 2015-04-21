@@ -50,6 +50,7 @@ The last thing to do is write a basic file to execute your bot from. Given the f
 You can write the following in `main.js`:
 
 ```JavaScript
+var path = require("path");
 var PlugBotBase = require("PlugBotBase");
-PlugBotBase.start(__dirname + "/..");
+PlugBotBase.start(path.resolve(__dirname, ".."));
 ```
