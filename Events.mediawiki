@@ -454,10 +454,18 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| newDescription
+| String
+| The room's new description following this event.
+| No
+|-
+| userID
+| Integer
+| The user ID of the moderator who changed the room's description.
+| No
 |}
+
+This event is triggered by a moderator changing the room's description.
 
 == ROOM_JOIN ==
 
@@ -467,10 +475,13 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| roomName
+| String
+| The name of the room the bot has joined.
+| No
 |}
+
+This event is triggered when the bot connects to a room.
 
 == ROOM_MIN_CHAT_LEVEL_UPDATE ==
 
@@ -480,10 +491,18 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| minLevel
+| Integer
+| The new minimum level which is required to chat in the room. Only users at or above this level will be able to chat.
+| No
+|-
+| userID
+| Integer
+| The user ID of the moderator who changed the minimum chat level for the room.
+| No
 |}
+
+This event is triggered when a moderator changes the minimum level required to chat in the room.
 
 == ROOM_NAME_UPDATE ==
 
@@ -493,10 +512,18 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| newName
+| String
+| The new name of the room.
+| No
+|-
+| userID
+| Integer
+| The user ID of the moderator who changed the name of the room.
+| No
 |}
+
+This event is triggered when a moderator changes the name of the room.
 
 == ROOM_WELCOME_UPDATE ==
 
@@ -506,10 +533,18 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| newWelcomeMessage
+| String
+| The new welcome message that users will see when joining the room.
+| No
+|-
+| userID
+| Integer
+| The user ID of the moderator who changed the room's welcome message.
+| No
 |}
+
+This event is triggered when a moderator changes the welcome message for the room.
 
 == SKIP ==
 
@@ -519,49 +554,31 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| userID
+| Integer
+| The user ID of the user who was DJing and decided to skip.
+| No
 |}
+
+This event is triggered when a user decides to skip their own song. It is not triggered by a moderator forcibly skipping a DJ.
 
 == USER_JOIN ==
 
-{|
-! Key
-! Type
-! Meaning
-! Optional
-|-
-|
-|
-|
-|}
+''This event passes a User object to its event listeners.'' TODO: add link
+
+This event is triggered whenever a user joins the room.
 
 == USER_LEAVE ==
 
-{|
-! Key
-! Type
-! Meaning
-! Optional
-|-
-|
-|
-|
-|}
+''This event passes a User object to its event listeners.'' TODO: add link
+
+This event is triggered whenever a user leaves the room.
 
 == USER_UPDATE ==
 
-{|
-! Key
-! Type
-! Meaning
-! Optional
-|-
-|
-|
-|
-|}
+''This event passes a User object to its event listeners.'' TODO: add link
+
+This event is triggered whenever a user currently in the room updates their user info.
 
 == VOTE ==
 
@@ -571,7 +588,13 @@ This event is triggered whenever a moderator changes somebody's role in the room
 ! Meaning
 ! Optional
 |-
-|
-|
-|
+| userID
+| Integer
+| The user ID of the user casting a vote.
+| No
+|-
+| vote
+| Integer
+| The value of the vote cast. Values are 1 for a Woot and -1 for a Meh.
+| No
 |}
