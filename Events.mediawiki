@@ -177,7 +177,7 @@ This event is triggered whenever a moderator locks or unlocks the wait list for 
 |-
 | userIDs
 | Array of Integers
-| The user IDs of the users who are in the wait list following this event, in order such that userIDs[0] will be the next DJ to play.
+| The user IDs of the users who are in the wait list following this event, in order such that <code>userIDs[0]</code> will be the next DJ to play.
 |}
 
 This event is triggered whenever the wait list changes. This includes:
