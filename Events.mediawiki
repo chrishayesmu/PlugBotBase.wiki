@@ -21,7 +21,7 @@ All event names here are from the Event enum. Each table represents what values 
 |-
 | startDate
 | String
-| The date and time, in UTC, that the media began playing at. The string is formatted as <code>yyyy-mm-dd HH:MM:SS.SSSSSS</code>.
+| A [http://en.wikipedia.org/wiki/Unix_time Unix timestamp] representing when this media began playing.
 |-
 | waitlistedDJs
 | Array of [[Types#User|Users]]
