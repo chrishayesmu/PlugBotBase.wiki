@@ -75,7 +75,7 @@ The "Score" object represents the total score of a media after it's finished pla
 |-
 | joinDate
 | String
-| The date and time, in UTC, when the user created their plug.dj account. The string is formatted as <code>yyyy-mm-dd HH:MM:SS.SSSSSS</code>.
+| A [http://en.wikipedia.org/wiki/Unix_time UNIX timestamp] representing when the user created their plug.dj account.
 |-
 | level
 | Integer
