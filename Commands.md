@@ -12,7 +12,7 @@ If you have files under `commands/` which are *not* commands (that is, they don'
 
 ## How do I write commands?
 
-Writing commands is easy! There's just a few things to consider:
+Writing commands is easy! You simply write a command module and stick it in the right place in your directory structure, and it will be picked up automatically when the bot starts. There's just a few things to consider:
 
 * **Aliases**: What names can your command be referred to by?
 * **Access control**: What plug.dj roles have access to your command? What happens if someone without permission tries to use it?
