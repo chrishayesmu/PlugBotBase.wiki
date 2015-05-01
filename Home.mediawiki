@@ -5,3 +5,4 @@ Otherwise, see the following pages for details on some specific aspects of PlugB
 * [[Actions]]
 * [[Config options]]
 * [[Events]]
+* [[Event listeners]]
