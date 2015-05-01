@@ -1,12 +1,12 @@
 ## What are commands?
 
-**Commands** are ways for the users in your room to interact with your bot. Any chat message beginning with <code>!</code> is interpreted as an attempt to issue a command to the bot. These messages are then parsed for the name of the command and any possible arguments to the command.
+**Commands** are ways for the users in your room to interact with your bot. Any chat message beginning with `!` is interpreted as an attempt to issue a command to the bot. These messages are then parsed for the name of the command and any possible arguments to the command.
 
 There's no limit to what you're allowed to do with commands, though you should probably try to have your bot send a chat message relatively soon after receiving a valid command, so your users know things are working.
 
 ## Where do they fit into my directory structure?
 
-Commands go in the <code>commands/</code> directory right under the base directory. Take a look at the [[Getting-Started#step-4-write-a-simple-starter-file|Getting Started]] page for an example.
+Commands go in the `commands/` directory right under the base directory. Take a look at the [[Getting-Started#step-4-write-a-simple-starter-file|Getting Started]] page for an example. You can have subdirectories under `command/`, and any command modules in there will also be picked up.
 
 ## How do I write commands?
 
@@ -28,7 +28,7 @@ These questions each correspond to an export from your command module. The follo
 | context
 | Object
 | No
-| If defined, your <code>handler</code> and <code>insufficientPermissionsHandler</code> are called with this context as their <code>this</code> object. Otherwise they will have no context set. It is generally preferred to use the [[Global Object]] instead of setting a context where possible.
+| If defined, your `handler` and `insufficientPermissionsHandler` are called with this context as their `this` object. Otherwise they will have no context set. It is generally preferred to use the [[Global Object]] instead of setting a context where possible.
 |-
 | handler
 | Function
@@ -38,12 +38,12 @@ These questions each correspond to an export from your command module. The follo
 | insufficientPermissionsHandler
 | Function
 | No
-| This function is called when a user attempts to use the command, but are unable to because you've set the <code>minimumRole</code> higher than their role within the room. It receives the same arguments as the <code>handler</code> function, and its callback context is handled the same way.
+| This function is called when a user attempts to use the command, but are unable to because you've set the `minimumRole` higher than their role within the room. It receives the same arguments as the `handler` function, and its callback context is handled the same way.
 |-
 | minimumRole
 | [[Enums#UserRole|UserRole]]
 | No
-| The minimum role a user must have to use the command. If not provided, all users can use the command. If this is set and a user with insufficient permission tries to use the command, and the <code>insufficientPermissionsHandler</code> is defined by the module, then the <code>insufficientPermissionsHandler</code> will be called.
+| The minimum role a user must have to use the command. If not provided, all users can use the command. If this is set and a user with insufficient permission tries to use the command, and the `insufficientPermissionsHandler` is defined by the module, then the `insufficientPermissionsHandler` will be called.
 |-
 | triggers
 | Array of Strings
