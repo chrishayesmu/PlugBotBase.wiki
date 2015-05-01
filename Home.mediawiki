@@ -2,7 +2,7 @@ New to PlugBotBase? See the [[Getting Started]] page for information on how to j
 
 Otherwise, see the following pages for details on some specific aspects of PlugBotBase:
 
-* [[Actions]]
+* [[Commands]]
 * [[Config options]]
 * [[Events]]
 * [[Event listeners]]
