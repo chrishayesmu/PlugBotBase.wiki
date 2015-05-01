@@ -1,14 +1,14 @@
-== What are commands? ==
+## What are commands?
 
 '''Commands''' are ways for the users in your room to interact with your bot. Any chat message beginning with <code>!</code> is interpreted as an attempt to issue a command to the bot. These messages are then parsed for the name of the command and any possible arguments to the command.
 
 There's no limit to what you're allowed to do with commands, though you should probably try to have your bot send a chat message relatively soon after receiving a valid command, so your users know things are working.
 
-== Where do they fit into my directory structure? ==
+## Where do they fit into my directory structure?
 
 Commands go in the <code>commands/</code> directory right under the base directory. Take a look at the [[Getting-Started#step-4-write-a-simple-starter-file|Getting Started]] page for an example.
 
-== How do I write commands? ==
+## How do I write commands?
 
 Writing commands is easy! There's just a few things to consider:
 
@@ -51,7 +51,7 @@ These questions each correspond to an export from your command module. The follo
 | These are the aliases which your command is known by. All of them are treated equivalently for purposes of triggering your command, but if your command handler wants to know which one was used, you can find that within the [[Events#CHAT_COMMAND|command event]] object passed to your handler.
 |}
 
-== Simple example ==
+## A simple example
 
 Here, we'll show a simple command to print some information for users.
 
