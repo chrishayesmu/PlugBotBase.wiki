@@ -6,7 +6,7 @@ There's no limit to what you're allowed to do with commands, though you should p
 
 ## Where do they fit into my directory structure?
 
-Commands go in the `commands/` directory right under the base directory. Take a look at the [[Getting-Started#step-4-write-a-simple-starter-file|Getting Started]] page for an example. You can have subdirectories under `command/`, and any command modules in there will also be picked up.
+Commands go in the `commands/` directory right under the base directory. Take a look at the [[Getting Started|Getting-Started#step-4-write-a-simple-starter-file]] page for an example. You can have subdirectories under `command/`, and any command modules in there will also be picked up.
 
 ## How do I write commands?
 
