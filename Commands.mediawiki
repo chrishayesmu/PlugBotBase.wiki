@@ -12,8 +12,7 @@ Writing commands is easy! There's just a few things to consider:
 * '''Functionality''': What happens when your command is triggered?
 
 These questions each correspond to an export from your command module. The following list is all of the recognized exports from the module:
-
-
+<br />
 
 {|
 ! Name
