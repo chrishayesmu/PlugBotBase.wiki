@@ -1,6 +1,6 @@
 ## What are commands?
 
-'''Commands''' are ways for the users in your room to interact with your bot. Any chat message beginning with <code>!</code> is interpreted as an attempt to issue a command to the bot. These messages are then parsed for the name of the command and any possible arguments to the command.
+**Commands** are ways for the users in your room to interact with your bot. Any chat message beginning with <code>!</code> is interpreted as an attempt to issue a command to the bot. These messages are then parsed for the name of the command and any possible arguments to the command.
 
 There's no limit to what you're allowed to do with commands, though you should probably try to have your bot send a chat message relatively soon after receiving a valid command, so your users know things are working.
 
@@ -12,9 +12,9 @@ Commands go in the <code>commands/</code> directory right under the base directo
 
 Writing commands is easy! There's just a few things to consider:
 
-* '''Aliases''': What names can your command be referred to by?
-* '''Access control''': What plug.dj roles have access to your command? What happens if someone without permission tries to use it?
-* '''Functionality''': What happens when your command is triggered?
+* **Aliases**: What names can your command be referred to by?
+* **Access control**: What plug.dj roles have access to your command? What happens if someone without permission tries to use it?
+* **Functionality**: What happens when your command is triggered?
 
 These questions each correspond to an export from your command module. The following list is all of the recognized exports from the module:
 
