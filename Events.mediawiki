@@ -92,7 +92,7 @@ This event is triggered by any type of message entered into the plug.dj chat box
 | The username of the user who sent the command.
 |-
 | userRole
-| String ([[Enums#UserRole|UserRole]])
+| [[Enums#UserRole|UserRole]]
 | The role of the user who sent the command.
 |}
 
