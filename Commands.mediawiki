@@ -22,10 +22,17 @@ These questions each correspond to an export from your command module. The follo
 | handler
 | Function
 | Yes
-| The function to call when an authorized user triggers the command. The callback is invoked with the same arguments as in the [[Events#CHAT_COMMAND|command event]]. If a context is provided by the module, the callback is invoked within that context.
+| The function to call when an authorized user triggers the command. The callback is invoked with two arguments:  the first is the [[Events#CHAT_COMMAND|command event]], and the second is the bot's [[Global Object]]. If a context is provided by the module, the callback is invoked within that context.
 |-
 | minimumRole
 | [[Enums#UserRole|UserRole]]
 | No
 | The minimum role a user must have to use the command. If not provided, all users can use the command. If this is set and a user with insufficient permission tries to use the command, and the <code>insufficientPermissionsHandler</code> is defined by the module, then the <code>insufficientPermissionsHandler</code> will be called.
+|-
+| triggers
+| Array of Strings
+| Yes
+| These are the aliases which your command is known by. All of them are treated equivalently for purposes of triggering your command, but if your command handler wants to know which one was used, you can find that within the [[Events#CHAT_COMMAND|command event]] object passed to your handler.
 |}
+
+== Simple example ==
