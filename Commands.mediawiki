@@ -52,3 +52,18 @@ These questions each correspond to an export from your command module. The follo
 |}
 
 == Simple example ==
+
+Here, we'll show a simple command to print some information for users.
+
+<code>
+var PlugBotBase = require("PlugBotBase");
+
+function handler(event, globalObject) {
+    globalObject.bot.sendChat("Hi! You can find out more about the bot here: https://github.com/me/mybot");
+}
+
+module.exports = {
+    handler: handler,
+    triggers: ["help", "info"]
+};
+</code>
