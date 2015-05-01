@@ -55,8 +55,7 @@ These questions each correspond to an export from your command module. The follo
 
 Here, we'll show a simple command to print some information for users.
 
-<pre>
-<code>
+```JavaScript
 var PlugBotBase = require("PlugBotBase");
 
 function handler(event, globalObject) {
@@ -67,5 +66,4 @@ module.exports = {
     handler: handler,
     triggers: ["help", "info"]
 };
-</code>
-<pre>
+```
