@@ -1,0 +1,31 @@
+== What are commands? ==
+
+
+== Where do they fit into my directory structure? ==
+
+== How do I write commands? ==
+
+Writing commands is easy! There's just a few things to consider:
+
+* '''Aliases''': What names can your command be referred to by?
+* '''Access control''': What plug.dj roles have access to your command? What happens if someone without permission tries to use it?
+* '''Functionality''': What happens when your command is triggered?
+
+These questions each correspond to an export from your command module. The following list is all of the recognized exports from the module:
+
+{|
+! Name
+! Type
+! Required
+! Description
+|-
+| handler
+| Function
+| Yes
+| The function to call when an authorized user triggers the command. The callback is invoked with the same arguments as in the [[Events#CHAT_COMMAND|command event]]. If a context is provided by the module, the callback is invoked within that context.
+|-
+| minimumRole
+| [[Enums#UserRole|UserRole]]
+| No
+| The minimum role a user must have to use the command. If not provided, all users can use the command. If this is set and a user with insufficient permission tries to use the command, and the <code>insufficientPermissionsHandler</code> is defined by the module, then the <code>insufficientPermissionsHandler</code> will be called.
+|}
