@@ -8,6 +8,8 @@ There's no limit to what you're allowed to do with commands, though you should p
 
 Commands go in the `commands/` directory right under the base directory. Take a look at the [[Getting Started|Getting-Started#step-4-write-a-simple-starter-file]] page for an example. You can have subdirectories under `command/`, and any command modules in there will also be picked up.
 
+If you have files under `commands/` which are *not* commands (that is, they don't have the exports listed as required below) they'll be ignored.
+
 ## How do I write commands?
 
 Writing commands is easy! There's just a few things to consider:
