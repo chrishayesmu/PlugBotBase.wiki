@@ -19,11 +19,9 @@ Writing commands is easy! There's just a few things to consider:
 These questions each correspond to an export from your command module. The following list is all of the recognized exports from the module:
 
 
-{|
-! Name
-! Type
-! Required
-! Description
+
+Name | Type | Required | Description
+-----|------|----------|------------
 |-
 | context
 | Object
