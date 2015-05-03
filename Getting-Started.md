@@ -1,6 +1,18 @@
 ## Step 1: NPM setup ##
 
-Either add a dependency to PlugBotBase in your `packages.json` and run `npm install`, or just run `npm install PlugBotBase`.
+In your `package.json` file, add plugbotbase to your dependencies section:
+
+```json
+{
+    ...
+    "dependencies": {
+        ...
+        "plugbotbase": "*"
+    }
+}
+```
+
+..and then run `npm install`.
 
 ## Step 2: Set up your configuration ##
 
