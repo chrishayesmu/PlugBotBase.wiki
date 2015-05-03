@@ -45,3 +45,7 @@ Using configuration like this allows you to easily adjust the behavior of your b
 
 1. **Configuration is immutable by default.** After the configuration files have been read, it's not possible to programmatically change any of the config values. This helps keep your bot simple to understand; config is not something which you tend to change during the lifetime of a program. This setting can be overridden if you feel that it's justified - for example, if you have a command line or web interface to allow changing configuration while the bot is running. (TODO add link)
 2. **Overlapping configuration is non-deterministic.** If you have the same key with different values in two config files, there's no telling which one will win. PlugBotBase is able to provide defaults for the built-in configuration files through a different mechanism.
+
+## Built-in config options ##
+
+You can find a full listing of the available built-in options [[here|Config options]].
