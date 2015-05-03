@@ -48,4 +48,4 @@ Using configuration like this allows you to easily adjust the behavior of your b
 
 ## Built-in config options ##
 
-You can find a full listing of the available built-in options [[here|Config options]].
+You can find a full listing of the available built-in options [[here|Config options]]. Remember that all built-in options go under the `PlugBotBase` key.
