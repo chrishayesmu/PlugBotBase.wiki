@@ -11,6 +11,10 @@ All event names here are from the Event enum. Each table represents what values 
 | [[Types#User|User]]
 | The user who will is DJing after this event.
 |-
+| localStartDate
+| Integer
+| A [http://en.wikipedia.org/wiki/Unix_time Unix timestamp] representing when this media began playing. This is the start date according to the machine that the bot is running on, and can differ from the date provided by plug.dj.
+|-
 | media
 | [[Types#Media|Media]]
 | The media which is now playing after this event.
@@ -20,8 +24,8 @@ All event names here are from the Event enum. Each table represents what values 
 | '''Can be null.''' An object representing the song playing before this one. It has 3 keys: '''dj''' (a [[Types#User|User]] object), '''media''' (a [[Types#Media|Media]] object), and '''score''' (a [[Types#Score|Score]] object). This object will be null if there is no previous play (e.g., no one was DJing previously).
 |-
 | startDate
-| String
-| A [http://en.wikipedia.org/wiki/Unix_time Unix timestamp] representing when this media began playing.
+| Integer
+| A [http://en.wikipedia.org/wiki/Unix_time Unix timestamp] representing when this media began playing. This is the date according to plug.dj, which may not agree with your local clock.
 |-
 | waitlistedDJs
 | Array of [[Types#User|Users]]
